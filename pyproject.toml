@@ -1,0 +1,20 @@
+[project]
+name = "caro-ai"
+version = "1.0.0"
+description = "Caro (Gomoku) AI — PvP Online, AI modes, ELO rating"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.100.0",
+    "uvicorn[standard]>=0.20.0",
+    "motor>=3.3.0",
+    "python-jose[cryptography]>=3.3.0",
+    "bcrypt>=4.0.0",
+    "websockets>=11.0",
+    "pydantic>=2.0.0",
+    "python-multipart>=0.0.6",
+    "python-dotenv>=1.0.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+ai = ["torch>=2.0.0"]
